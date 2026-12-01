@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100c1b">
+  <meta name="description" content="PandaLZero is a paid mint of 3,333 pixel pandas on Robinhood Chain.">
+  <title>PandaLZero | NFT Mint</title>
+  <link rel="icon" href="panda-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="mint.js?v=4"></script>
+  <script type="module" src="gallery.js?v=3"></script>
+</head>
+<body>
+  <header class="topbar" id="top">
+    <div class="shell top-inner">
+      <a class="brand" href="#top"><img src="panda-icon.png" alt="" width="37" height="37"><span>PandaL<span class="violet">Zero</span></span></a>
+      <nav aria-label="Main navigation"><a href="#mint">01 / MINT</a><a href="#collection">02 / COLLECTION</a><a href="#faq">03 / DETAILS</a></nav>
+      <button class="wallet secondary" id="wallet" type="button">Connect wallet</button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero" id="mint" aria-labelledby="mint-title">
+      <div class="showcase">
+        <figure class="cover">
+          <div class="cover-image"><img id="featured-art" src="panda-cover.png" alt="Pixel-art panda in a purple shirt against a black background" width="400" height="400" fetchpriority="high"><div class="chain-tag"><span></span> ROBINHOOD CHAIN</div></div>
+          <figcaption><div aria-live="polite"><strong id="art-title">PandaLZero</strong><small id="art-subtitle">Collection artwork</small></div><button id="reset-art" class="secondary" type="button" hidden>Cover art</button></figcaption>
+        </figure>
+
+        <section class="gallery" id="collection" aria-labelledby="gallery-heading" hidden>
+          <div class="gallery-header">
+            <div><h2 id="gallery-heading">Collection preview</h2><small>24 token previews</small></div>
+            <div class="gallery-controls">
+              <button id="gallery-prev" type="button" aria-label="Previous panda">‹</button>
+              <button id="gallery-motion" type="button" aria-label="Pause the gallery"><span aria-hidden="true">Ⅱ</span></button>
+              <button id="gallery-next" type="button" aria-label="Next panda">›</button>
+            </div>
+          </div>
+          <div class="gallery-window" id="gallery-window"><div class="gallery-track" id="gallery-track"></div></div>
+        </section>
+      </div>
+
+      <div class="mint-panel">
+        <h1 id="mint-title">PandaL<span>Zero</span></h1>
+        <p class="intro" hidden></p>
+
+        <div class="mint-controls mint-sheet">
+          <div class="mint-sheet-header"><h2>Mint.</h2><div class="phase"><span id="mint-phase">PENDING</span></div></div>
+          <div class="progress-line"><div><span>Minted</span><strong id="minted">— / 3,333</strong></div><progress id="progress" aria-label="Mint progress" max="3333"></progress><small id="count-help">Live count appears once the contract goes live.</small></div>
+          <div class="quantity"><div><label for="qty">Mint quantity</label><small id="limit-label">Up to 100 per wallet</small></div><div class="stepper"><button id="less" type="button" aria-label="Decrease quantity">−</button><input id="qty" inputmode="numeric" pattern="[0-9]*" value="1" aria-describedby="limit-label"><button id="more" type="button" aria-label="Increase quantity">+</button></div></div>
+          <div class="quick-select"><span>Quick select</span><div aria-label="Quick quantities" role="group"><button type="button" data-quantity="10">10</button><button type="button" data-quantity="20">20</button><button type="button" data-quantity="100">100</button></div></div>
+          <button class="primary" id="mint-action" type="button" disabled>Mint not open yet</button>
+          <a class="transaction" id="transaction" target="_blank" rel="noopener noreferrer" hidden>View transaction</a>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="collection" aria-labelledby="collection-title">
+      <div><p class="section-label">THE COLLECTION</p><h2 id="collection-title">Meet the pandas.</h2></div>
+      <p>Every PandaLZero is a pixel panda with its own palette and traits. The artwork and metadata are generated on-chain, so your panda’s image stays with its NFT.</p>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div><p class="section-label">FAQ</p><h2 id="faq-title">Mint details.</h2></div>
+      <div class="faq-list">
+        <details><summary>What is PandaLZero?</summary><p>PandaLZero is a collection of 3,333 pixel pandas on Robinhood Chain.</p></details>
+        <details><summary>How much does a panda cost?</summary><p>Each NFT costs 0.0007 ETH, plus network gas. Your wallet shows the fee before you sign.</p></details>
+        <details><summary>Can I use a different coin?</summary><p>Use Get ETH to swap or bridge a supported asset into ETH on Robinhood Chain, then return to mint. Routes, minimums and fees depend on your asset and its network.</p></details>
+        <details><summary>Which wallet can I use?</summary><p>Mint yours for 0.0007 ETH per NFT, plus network gas.</p><p>Connect an EVM browser wallet such as MetaMask. On mobile, open this page in a compatible wallet’s browser.</p></details>
+        <details><summary>Where can I see my NFT?</summary><p>After minting, open your transaction on the block explorer to see the token IDs owned by your wallet.</p></details>
+      </div>
+    </section>
+    <p class="site-status status" id="status" role="status" aria-live="polite">Waiting for the collection’s contract to go live.</p>
+  </main>
+
+  <footer><div class="shell footer-inner"><a class="brand" href="#top"><img src="panda-icon.png" alt="" width="29" height="29"><span>PandaL<span class="violet">Zero</span></span></a><span>Built for Robinhood Chain</span></div></footer>
+</body>
+</html>
